@@ -2,8 +2,6 @@
 
 A co-op first-person horror shooter with base building: the Foundation invades the Backrooms. Built in **O3DE 26.10**.
 
-Design doc: https://claude.ai/artifact/YTNiz8wGTzr5ceY7oDRFXG
-
 ## What's in here
 
 | Path | What it is |
